@@ -1,6 +1,3 @@
-Here’s the Markdown for the documentation that was saved to the example.
-
-```
 # The Met Collection API — Get Object by ID
 
 Retrieve metadata for a specific object from The Metropolitan Museum of Art Collection API.
